@@ -3,7 +3,7 @@ module github.com/miscord-dev/dexchange
 go 1.26.7
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.44.0
 	k8s.io/api v0.35.4
